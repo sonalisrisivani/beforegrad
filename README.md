@@ -6,6 +6,8 @@ BeforeGrad is a web platform for college students (from any college) to discover
 
 Students join with one account (via Google or GitHub) so they have genuine, verifiable work to link on resumes and explain clearly in interviews.
 
+![BeforeGrad Contribute workspace showing skill-isolated open-source issues and starter guide](docs/screenshots/contribute.png)
+
 ---
 
 ## Core Features
@@ -90,7 +92,9 @@ npm run build
 │   ├── PRD.md                        # Product requirements and V2 roadmap
 │   ├── UI_DESIGN_BRIEF.md            # 9-page UI/UX design specification
 │   ├── build-architecture.mjs        # Declarative system architecture diagram generator
-│   └── beforegrad-architecture.drawio
+│   ├── beforegrad-architecture.drawio
+│   └── screenshots/
+│       └── contribute.png            # Contribute workspace screenshot
 └── frontend/                         # React + TypeScript + Tailwind CSS v4 + Vite app
     ├── package.json
     ├── public/assets/                # Tech stack icons and sample avatars
